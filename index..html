@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>TRANG WEB CÁ NHÂN</title> 
+	<meta charset="utf-8">
+	<style>
+		body{
+			margin:0;
+			font-family: Arial;
+		}
+
+		.banner {
+			background:url("cong_truong.jpg") no-repeat center center;
+			background-size: cover;
+			padding:200px 0; 
+			text-align: center;
+			color: red;
+			font-family: Algerian;
+		}
+		.banner h1{font-size:50px;margin:0;}
+		.banner p{font-size:25px;color: yellow;}
+
+		.menu{
+			background:black;
+			padding:10px;
+			text-align:center;
+		}
+		.menu a{
+			color:white;
+			margin:0 15px;
+			text-decoration:none;
+			font-size:18px;
+		}
+		.menu a:hover{
+			color:yellow;
+		}
+
+		.slogan{display:flex;}
+		.row{
+			width:33%;
+			text-align:center;
+			font-size:22px;
+			color:blue;
+			transition:0.3s;
+		}
+		.row:hover{
+			transform:scale(1.1);
+			color:red;
+		}
+
+		.anhtruong{
+			text-align:center;
+			margin:20px;
+		}
+		.anhtruong img{
+			width:80%;
+			border-radius:15px;
+			box-shadow:0 0 10px gray;
+			transition:0.3s;
+		}
+		.anhtruong img:hover{
+			transform:scale(1.05);
+		}
+
+		/* ẢNH CÁ NHÂN */
+		.anhcanhan{
+			text-align:center;
+			margin:20px 0;
+		}
+		.anhcanhan img{
+			width:60%;
+			border-radius:15px;
+			box-shadow:0 0 10px gray;
+			transition:0.3s;
+		}
+		.anhcanhan img:hover{
+			transform:scale(1.05);
+		}
+
+		.noidung{
+			padding:20px;
+			font-size:20px;
+		}
+
+		.skill{
+			margin:10px 0;
+		}
+		.bar{
+			background:#ddd;
+			border-radius:10px;
+			overflow:hidden;
+		}
+		.fill{
+			background:pink;
+			padding:5px;
+			color:white;
+		}
+
+		.button{
+			display:inline-block;
+			padding:10px 20px;
+			background:purple;
+			color:white;
+			text-decoration:none;
+			border-radius:10px;
+			margin-top:10px;
+		}
+		.button:hover{
+			background:red;
+		}
+
+		.chantrang {
+			background-color: yellow;
+			color: red;
+			padding: 20px;
+			text-align: center;
+			font-size: 20px;
+		}
+	</style>
+</head>
+
+<body>
+
+	<div class="menu">
+		<a href="#">Trang chủ</a>
+		<a href="#">Giới thiệu</a>
+		<a href="#">Kỹ năng</a>
+		<a href="#">Liên hệ</a>
+	</div>
+
+	<div class="banner">
+		<h1>NGUYỄN THỊ NHƯ QUỲNH</h1>
+		<p>Học sinh lớp 12A5 - Trường THPT số 1 Nguyễn Huệ</p>
+	</div>
+
+	<div class="anhtruong">
+		<img src="cong_truong.jpg" alt="Cổng trường THPT Nguyễn Huệ">
+	</div>
+
+	<div class="slogan">
+		<div class="row"><h3>Chia sẻ</h3></div>
+		<div class="row"><h3>Học hỏi</h3></div>
+		<div class="row"><h3>Sáng tạo</h3></div>
+	</div>
+
+	<div class="noidung">
+		<h2>Giới thiệu bản thân</h2>
+
+		<!-- ẢNH TRÊN -->
+		<div class="anhcanhan">
+			<img src="anhtren.jpg" alt="Ảnh cá nhân trên">
+		</div>
+
+		<p><b>Sở thích:</b> Nuôi cún, chăm sóc thú cưng.</p>
+		<p><b>Môn học yêu thích:</b> Thể dục.</p>
+		<p><b>Khả năng đặc biệt:</b> Giải quyết vấn đề nhanh trong tình huống khó.</p>
+
+		<!-- ẢNH DƯỚI -->
+		<div class="anhcanhan">
+			<img src="anhduoi.jpg" alt="Ảnh cá nhân dưới">
+		</div>
+
+		<h2>Kỹ năng</h2>
+
+		<div class="skill">
+			<p>Chăm sóc thú cưng</p>
+			<div class="bar"><div class="fill" style="width:90%">90%</div></div>
+		</div>
+
+		<div class="skill">
+			<p>Giao tiếp</p>
+			<div class="bar"><div class="fill" style="width:85%">85%</div></div>
+		</div>
+
+		<div class="skill">
+			<p>Xử lý tình huống</p>
+			<div class="bar"><div class="fill" style="width:88%">88%</div></div>
+		</div>
+
+		<a href="mailto:nquynh1058@gmail.com" class="button">Liên hệ qua Gmail</a>
+	</div>
+
+	<div class="chantrang">
+		<p>Thông tin liên hệ:</p>
+		<p>Số điện thoại: 0363105604</p>
+		<p>Gmail: <a href="mailto:nquynh1058@gmail.com">nquynh1058@gmail.com</a></p>
+	</div>
+
+</body>
+</html>
